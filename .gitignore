@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+venv/
+env/
+.idea/
+.vscode/
+*.db
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+bin/
+target/
+.classpath
+.project
+.settings/
+
+# IDE
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
